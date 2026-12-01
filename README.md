@@ -1,5 +1,5 @@
 # 💫 About Me:
-My name is Nathaniel Evans, I go by Nate. I'm studying computer science with a minor in mathematics at CCSU. <br>I love motosport and supercars, favorite car is the Essenza SCV12
+My name is Nathaniel Evans, I go by Nate. I'm studying computer science at CCSU. <br>I love motosport and supercars, favorite car is the Essenza SCV12
 
 
 ## 🌐 Socials:
